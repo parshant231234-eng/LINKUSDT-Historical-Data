@@ -8,9 +8,9 @@ An institutional-grade, open-source archive of cleaned, standardized, and valida
 - **Symbol:** `LINKUSDT`
 - **Market:** Binance Spot
 - **Timeframe:** 1 Minute (`1m`)
-- **Total Months:** `94` months
-- **Total Candles:** `4,083,470` 1-minute candles
-- **Historical Range:** `2019-01-16 10:00:00` to `2026-10-24 23:59:00` (UTC)
+- **Total Months:** `95` months
+- **Total Candles:** `4,103,630` 1-minute candles
+- **Historical Range:** `2019-01-16 10:00:00` to `2026-11-07 23:59:00` (UTC)
 - **Schema:** `timestamp, datetime_utc, open, high, low, close, volume, quote_volume, trade_count, taker_buy_volume, taker_buy_quote_volume`
 
 ---
